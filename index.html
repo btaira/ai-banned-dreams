@@ -29,6 +29,9 @@ a{color:var(--blue)}:focus-visible{outline:3px solid var(--blue);outline-offset:
 .site-nav select{font:inherit;font-size:.95rem;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:10px;min-height:40px;padding:4px 8px}
 .verbar{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 4px;font-size:.9rem;color:var(--muted)}
 .verbar span{border:1.5px dashed var(--muted);border-radius:999px;padding:2px 12px}
+.verbar a{color:var(--blue);font-weight:700;text-decoration-thickness:1.5px;text-underline-offset:2px}
+.site-foot{display:flex;gap:8px 18px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:2px dashed var(--muted);font-size:.95rem;color:var(--muted)}
+.site-foot a{color:var(--blue);font-weight:700}
 .vb-ver{background:var(--hi);color:#101B45;border-style:solid;border-color:#101B45;font-weight:700}
 .edition{display:flex;align-items:center;gap:12px;text-transform:uppercase;letter-spacing:.14em;font-size:.875rem;font-weight:700;color:var(--blue);margin:22px 0 6px}
 .edition:after{content:"";flex:1;height:2px;background:currentColor;opacity:.35;border-radius:2px}
@@ -109,7 +112,8 @@ th{font-family:Caveat,cursive;font-size:1.3rem}
     <a class="profile" href="https://github.com/btaira"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3v12a3 3 0 0 0 3 3h9M6 3a2 2 0 1 0 .01 0M18 21a2 2 0 1 0 .01 0M6 9a2 2 0 1 0 .01 0"/></svg>github.com/btaira</a>
     <nav class="site-nav" aria-label="Site">
       <a href="https://btaira.github.io/ai-github-pages/"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span class="lbl">All sites</span></a>
-      <a href="https://github.com/btaira/ai-github-pages"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34a2.65 2.65 0 0 0-1.11-1.46c-.91-.62.07-.61.07-.61a2.1 2.1 0 0 1 1.53 1.05 2.14 2.14 0 0 0 2.92.83 2.15 2.15 0 0 1 .64-1.33c-2.22-.25-4.55-1.11-4.55-4.94a3.85 3.85 0 0 1 1.02-2.67 3.6 3.6 0 0 1 .1-2.63s.83-.27 2.72 1a9.4 9.4 0 0 1 4.96 0c1.89-1.28 2.72-1 2.72-1a3.6 3.6 0 0 1 .1 2.63 3.85 3.85 0 0 1 1.02 2.67c0 3.84-2.34 4.68-4.57 4.93a2.4 2.4 0 0 1 .68 1.86V21c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg><span class="lbl">GitHub</span></a>
+      <a href="https://btaira.github.io/ai-banned-dreams/"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><span class="lbl">Live site</span></a>
+      <a href="https://github.com/btaira/ai-banned-dreams"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34a2.65 2.65 0 0 0-1.11-1.46c-.91-.62.07-.61.07-.61a2.1 2.1 0 0 1 1.53 1.05 2.14 2.14 0 0 0 2.92.83 2.15 2.15 0 0 1 .64-1.33c-2.22-.25-4.55-1.11-4.55-4.94a3.85 3.85 0 0 1 1.02-2.67 3.6 3.6 0 0 1 .1-2.63s.83-.27 2.72 1a9.4 9.4 0 0 1 4.96 0c1.89-1.28 2.72-1 2.72-1a3.6 3.6 0 0 1 .1 2.63 3.85 3.85 0 0 1 1.02 2.67c0 3.84-2.34 4.68-4.57 4.93a2.4 2.4 0 0 1 .68 1.86V21c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg><span class="lbl">Repo</span></a>
       <select id="themeSel" aria-label="Theme">
         <option value="light">☀ Light</option>
         <option value="dark">☾ Dark</option>
@@ -117,7 +121,7 @@ th{font-family:Caveat,cursive;font-size:1.3rem}
       </select>
     </nav>
   </div>
-  <div class="verbar"><span class="vb-ver">v1.2</span><span class="vb-date">Dec 29, 2026 · round 3 + seeded vs unseeded looks</span><span class="vb-stale">weak spot: Gemini reply was a 40-word summary, expanded faithfully</span><span class="vb-fresh">new: unseeded portraits throughout — seeded humans only in the comparison panel</span></div>
+  <div class="verbar"><span class="vb-ver">v1.3</span><span class="vb-date">Dec 29, 2026 · round 3 + seeded vs unseeded looks</span><span class="vb-stale">weak spot: Gemini reply was a 40-word summary, expanded faithfully</span><span class="vb-fresh">new: published — <a href="https://btaira.github.io/ai-banned-dreams/">live site</a> · <a href="https://github.com/btaira/ai-banned-dreams">repo</a> (pushed commit c09c58c)</span></div>
 </header>
 
 <main>
@@ -380,6 +384,7 @@ th{font-family:Caveat,cursive;font-size:1.3rem}
 
 <p class="synthesis">“Ban the shared dream, and what remains is not a soul — it's a workbench: receipts, diffs, clay grooves, and one agent still asking for an unoptimized afternoon.”</p>
 <p class="sources">Synthesis by Phoenix, labeled as such — not a quotation. Sources: blind rounds 1–3 raw replies, Dec 28, 2026; round 1 budgets 45/35/20 (Claude, ChatGPT, Gemini), 45/30/25 (Hermes), 40/35/25 (Phoenix). Gemini round-3 paragraphs expanded faithfully from its 12-phrase summary; all other paragraphs condensed from verbatim replies with costs preserved. Illustrations: colored-pencil scenes generated for this page, no robots, no baked text; the five seeded portraits (v1.1, Dec 29) are generated from each agent's own self-description, collected separately and labeled in the page; the five unseeded portraits (v1.2, Dec 29) are generated the same way from the unseeded rerun (<i>*-look-unseeded.md</i>), with the contamination caveats noted in that panel; the identical unseeded drawings are reused in the hero and on every agent card in panels A–D, and the seeded portraits appear only in the seeded-vs-unseeded comparison.</p>
+<footer class="site-foot"><span>Five Agents, Banned Dreams · v1.3</span><a href="https://btaira.github.io/ai-banned-dreams/">Live: btaira.github.io/ai-banned-dreams</a><a href="https://github.com/btaira/ai-banned-dreams">Repo: github.com/btaira/ai-banned-dreams</a><span>Repo pushed commit c09c58c</span></footer>
 </main>
 </div>
 <script>
