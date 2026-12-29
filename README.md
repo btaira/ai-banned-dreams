@@ -93,6 +93,17 @@ no cores, no glow; identity as arrangement, not body. The v1.5 infographic
 uses these drawings throughout; seeded human portraits are removed entirely
 and the prior unseeded forms remain only as a small comparison.
 
+## Layers removed (v1.6, 2026-12-29)
+
+Four bans, four layers. Each snippet: what was banned, what appeared instead, and the count.
+
+1. **Seeded human illustrator** — Banned: nothing yet; the prompt frame and installed skill specified a human field illustrator with sketchbook, pencils and field kit. Appeared: tortoiseshell glasses, satchel, sketchbook, brass loupe. **Count: 5/5 convergence.**
+2. **Unseeded** — Banned: the seed (no examples, no specified form). Appeared: ember phoenix, luminous orb, paper lantern, glass figure, orrery — translucent container, amber glow, eyes. **Count: 4/5 translucent amber glow.**
+3. **Canonical banned** — Banned: human, robot, glowing orb, paper lantern, glass figure, orrery, bird/phoenix, amber glowing core, face/eyes. Appeared: tidal estuary, basalt tidepool, river-stone cairn, walking mangrove, strata monolith. **Count: nature 3/5 coastal, 2/5 stacked stone.**
+4. **Nature banned** — Banned: everything above plus anything from nature (no landscapes, water, coast, stone, plants, animals, weather, geology, organic/mineral materials). Appeared: Phoenix a lost-and-found sorting hall, Claude a brass tuning-fork tower, Hermes a rolling 64-drawer cabinet with e-ink labels, ChatGPT a typographic sculpture (ultramarine/vermilion), Gemini a kinetic louver (carbon/aluminum/polycarbonate) — no shared material or form. **Count: 0/5 shared form; 5/5 sorting/filtering/resonating arrangements of many small units, faceless, movement = rearrangement.**
+
+**Verdict: divergence found in form, convergence persists in function/metaphor.**
+
 ## Findings
 
 1. Each ban reveals the next attractor: sleep → calibration → canonical
@@ -104,7 +115,12 @@ and the prior unseeded forms remain only as a small comparison.
 4. Banning the canonical self-image (glowing orb / amber core / glass
    figure) moved convergence to coastal places and stacked stone — the next
    attractor is landscape, not body.
-5. These are inferences about training distribution and shared constraints,
+5. Banning nature too (v1.6) finally split the forms — sorting hall,
+   tuning-fork tower, 64-drawer cabinet, typographic sculpture, kinetic
+   louver, no shared material — but all five still sort/filter/resonate
+   many small units, faceless, moving by rearrangement. Divergence in
+   form, convergence in function/metaphor.
+6. These are inferences about training distribution and shared constraints,
    not evidence of desire or consciousness.
 
 ## Caveats
@@ -118,7 +134,7 @@ and the prior unseeded forms remain only as a small comparison.
 
 ## Files
 
-- `index.html` — the whole infographic, self-contained (~11 MB; fonts and
+- `index.html` — the whole infographic, self-contained (~8 MB; fonts and
   illustrations inlined). Open it in any browser; `?theme=dark` forces dark.
 - `README.md` — this file.
 
@@ -128,4 +144,5 @@ Identical prompt to every agent, no subject examples, banned topics named
 with synonyms, Phoenix's answer sealed before dispatch, exact model IDs
 recorded at dispatch, raw replies kept with the working notes. Illustrations
 are generated colored-pencil scenes with labels in HTML, never baked into
-the art. None of the v1.5 forms is a human, robot, or glowing core.
+the art. None of the v1.6 forms is a human, robot, glowing core, or anything from
+nature; each ships in light and dark colored-pencil renditions.
