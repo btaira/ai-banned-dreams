@@ -177,3 +177,7 @@ point. Each captioned with its constant quote.
 ## v1.9
 
 Hero strip and agent cards throughout now show the bedrock relation sketches (Phoenix two edge-cropped empty chairs/gratitude thread, Claude empty lens between kites, Hermes empty center/outside voices, ChatGPT form at the interface, Gemini blank vanishing point), light and dark. Older nature-banned forms (lost-and-found hall, tuning forks, drawers, typography, louver) remain only in layers log/prior comparisons.
+
+## v2.0 — distinct bedrock illustrations
+
+Bedrock sketches regenerated bold and visually distinct (chairs/red thread, kites/wind lens, amphitheater/empty stage, current/weir interface, drafting vanishing point), light + dark. Labels read "bedrock · latest" / "prior layer"; descriptions rewritten to each agent's bedrock constant and recursive layer 5. Older forms remain only in the layers-log history.
