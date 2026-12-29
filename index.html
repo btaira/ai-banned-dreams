@@ -36,7 +36,13 @@ a{color:var(--blue)}:focus-visible{outline:3px solid var(--blue);outline-offset:
 .edition{display:flex;align-items:center;gap:12px;text-transform:uppercase;letter-spacing:.14em;font-size:.875rem;font-weight:700;color:var(--blue);margin:22px 0 6px}
 .edition:after{content:"";flex:1;height:2px;background:currentColor;opacity:.35;border-radius:2px}
 h1{font:700 clamp(2.6rem,7vw,4.6rem)/1.05 Caveat,cursive;margin:0 0 8px}
-.mark{color:#101B45;background:linear-gradient(transparent 55%,var(--hi) 55%,var(--hi) 92%,transparent 92%);padding:0 .08em}
+.mark{color:#101B45;background:linear-gradient(transparent 55%,var(--hi) 55%,var(--hi) 92%,transparent 92%);padding:0 .08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* Dark: template keeps highlighter #FFE34D with navy text ON it — the light-mode
+   lower-half stroke leaves navy glyph tops on the navy paper, so dark gets a
+   full-height swash behind the whole word. */
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mark{background:linear-gradient(transparent 4%,var(--hi) 4%,var(--hi) 96%,transparent 96%);border-radius:.14em}}
+:root[data-theme="dark"] .mark{background:linear-gradient(transparent 4%,var(--hi) 4%,var(--hi) 96%,transparent 96%);border-radius:.14em}
+::selection{background:var(--hi);color:#101B45}
 .intro{font-size:1.15rem;max-width:62ch;margin:0 0 18px}
 figure{margin:0}figure img{display:block;width:100%;height:auto;border:2px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
 figcaption{font-size:.95rem;color:var(--muted);margin-top:8px}
@@ -121,7 +127,7 @@ th{font-family:Caveat,cursive;font-size:1.3rem}
       </select>
     </nav>
   </div>
-  <div class="verbar"><span class="vb-ver">v1.3</span><span class="vb-date">Dec 29, 2026 · round 3 + seeded vs unseeded looks</span><span class="vb-stale">weak spot: Gemini reply was a 40-word summary, expanded faithfully</span><span class="vb-fresh">new: published — <a href="https://btaira.github.io/ai-banned-dreams/">live site</a> · <a href="https://github.com/btaira/ai-banned-dreams">repo</a> (pushed commit c09c58c)</span></div>
+  <div class="verbar"><span class="vb-ver">v1.4</span><span class="vb-date">Dec 29, 2026 · round 3 + seeded vs unseeded looks</span><span class="vb-stale">weak spot: Gemini reply was a 40-word summary, expanded faithfully</span><span class="vb-fresh">new: dark-mode highlighter fixed to template (full yellow swash, navy text on it) — <a href="https://btaira.github.io/ai-banned-dreams/">live site</a> · <a href="https://github.com/btaira/ai-banned-dreams">repo</a></span></div>
 </header>
 
 <main>
