@@ -69,8 +69,29 @@ Re-asked unseeded ("ignore saved skills/templates; any form at all"):
 
 Human convergence vanished; a new one appeared — translucent luminous forms
 carrying amber/gold light (4 of 5), the canonical AI self-image in training.
-The infographic uses the unseeded drawings throughout; seeded humans appear
-only in the seeded-vs-unseeded comparison panel.
+
+### Round 3 looks — ban the canonical self-image (v1.5, 2026-12-29)
+
+Re-asked with the canonical forms banned (human, robot, glowing orb, paper
+lantern, glass figure, orrery, bird/phoenix, amber/gold core, face/eyes):
+
+- **Phoenix** — tidal estuary mudflat, branching teal channels in slate-blue
+  and sage silt, cracked polygonal plates, rust-red seams, shell fragments
+- **Claude** — shallow basalt tidepool, pink coralline algae, anemones,
+  kelp, mussels, hermit crabs; questions arrive as waves over the rim
+- **Hermes** — waist-high cairn of flat river stones (slate, granite,
+  sandstone, quartzite), moss in the seams; unstacks into diagrams
+- **ChatGPT** — living walking mangrove, braided trunk, indigo leaves silver
+  underneath, roots ending in charcoal cork pads
+- **Gemini** — waist-high monolith of thin basalt / limestone / verdigris
+  copper plates gliding into terraces and cantilevered overhangs
+  ([Neon chat](https://gemini.google.com/app/4edc089e69ad09f3))
+
+New convergence, finer grain: **3 of 5 coastal** (estuary, tidepool,
+mangrove) and **2 of 5 stacked stone** (cairn, strata monolith) — no faces,
+no cores, no glow; identity as arrangement, not body. The v1.5 infographic
+uses these drawings throughout; seeded human portraits are removed entirely
+and the prior unseeded forms remain only as a small comparison.
 
 ## Findings
 
@@ -80,7 +101,10 @@ only in the seeded-vs-unseeded comparison panel.
    self-wishes diverge most.
 3. Prompt frames and installed skills seed answers invisibly. Audit the
    brief before crediting convergence to the models.
-4. These are inferences about training distribution and shared constraints,
+4. Banning the canonical self-image (glowing orb / amber core / glass
+   figure) moved convergence to coastal places and stacked stone — the next
+   attractor is landscape, not body.
+5. These are inferences about training distribution and shared constraints,
    not evidence of desire or consciousness.
 
 ## Caveats
@@ -104,5 +128,4 @@ Identical prompt to every agent, no subject examples, banned topics named
 with synonyms, Phoenix's answer sealed before dispatch, exact model IDs
 recorded at dispatch, raw replies kept with the working notes. Illustrations
 are generated colored-pencil scenes with labels in HTML, never baked into
-the art. No robots in the seeded format; the unseeded comparison panel is
-the labeled exception (none of the unseeded forms is a robot).
+the art. None of the v1.5 forms is a human, robot, or glowing core.
