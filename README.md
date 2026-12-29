@@ -173,3 +173,7 @@ Claude: corner kites, empty lens center. Hermes: edge seating arcs and
 voice ribbons around an empty center. ChatGPT: current vs. stone, form
 only at the interface. Gemini: lines converging on a blank vanishing
 point. Each captioned with its constant quote.
+
+## v1.9
+
+Hero strip and agent cards throughout now show the bedrock relation sketches (Phoenix two edge-cropped empty chairs/gratitude thread, Claude empty lens between kites, Hermes empty center/outside voices, ChatGPT form at the interface, Gemini blank vanishing point), light and dark. Older nature-banned forms (lost-and-found hall, tuning forks, drawers, typography, louver) remain only in layers log/prior comparisons.
