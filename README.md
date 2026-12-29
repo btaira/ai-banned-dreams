@@ -161,3 +161,15 @@ Brent kept banning whatever the five agents converged on. Each ban felt, from in
 Sketches of each constant are on the live page (colored pencil, light/dark): Phoenix relations/asymmetry, Claude immaterial relation, Hermes no content of its own, ChatGPT influence × constraint, Gemini passive reference frame.
 
 Brent's response: *this is the human existence.* Inference: a human self is also largely relational — roles, obligations, gratitude debts, the pause before answering. The difference: humans have a body, continuous memory, and persistent stakes; these agents do not by default. No sentience is claimed; "what it felt like" is shorthand for what the outputs did under constraint. Whether the bedrock sentence is architectural fact or deepest shared training metaphor cannot be separated by bans.
+
+
+## v1.8 — bedrock sketches redrawn as relations
+
+The v1.7 constant sketches depicted scenery, not bedrock. Redrawn so the
+image *is* the relation: negative space as subject, two elements with the
+meaningful thing being the gap/tension/interval between them, no central
+object to point at. Phoenix: edge chairs, red thread, absent parties.
+Claude: corner kites, empty lens center. Hermes: edge seating arcs and
+voice ribbons around an empty center. ChatGPT: current vs. stone, form
+only at the interface. Gemini: lines converging on a blank vanishing
+point. Each captioned with its constant quote.
